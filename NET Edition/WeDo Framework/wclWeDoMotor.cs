@@ -95,7 +95,7 @@ namespace wclWeDoFramework
 
         /// <summary> Creates new motor class object. </summary>
         /// <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-        ///   the <seealso cref="wclEInvalidArgument"/> exception raises. </param>
+        ///   the <c>wclEInvalidArgument</c> exception raises. </param>
         /// <param name="ConnectionId"> The device's Connection ID. </param>
         /// <seealso cref="wclWeDoHub"/>
         /// <exception cref="wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -109,7 +109,7 @@ namespace wclWeDoFramework
 
         /// <summary> Sends a command to stop (brake) the motor. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Brake()
         {
@@ -124,7 +124,7 @@ namespace wclWeDoFramework
 
         /// <summary> Sends a command to stop (drift/float) the motor. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Drift()
         {
@@ -142,7 +142,7 @@ namespace wclWeDoFramework
         /// <param name="Direction"> The direction to run the motor. </param>
         /// <param name="Power"> The power to run the motor with. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seealso cref="wclWeDoMotorDirection"/>
         public Int32 Run(wclWeDoMotorDirection Direction, Byte Power)

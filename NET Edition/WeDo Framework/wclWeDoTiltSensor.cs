@@ -222,7 +222,7 @@ namespace wclWeDoFramework
 
         /// <summary> Creates new tilt sensor device object. </summary>
         /// <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-        ///   the <seealso cref="wclEInvalidArgument"/> exception raises. </param>
+        ///   the <c>wclEInvalidArgument</c> exception raises. </param>
         /// <param name="ConnectionId"> The device's Connection ID. </param>
         /// <seealso cref="wclWeDoHub"/>
         /// <exception cref="wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -254,7 +254,7 @@ namespace wclWeDoFramework
         /// <summary> Sets the tilt sensor mode. </summary>
         /// <param name="Mode"> The tils sensor mode. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seealso cref="wclWeDoTiltSensorMode"/>
         public Int32 SetMode(wclWeDoTiltSensorMode Mode)

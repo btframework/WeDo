@@ -174,7 +174,7 @@ namespace wclWeDoFramework
 
         /// <summary> Switch off the RGB light on the device. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
 		public Int32 SwitchOff()
         {
@@ -191,7 +191,7 @@ namespace wclWeDoFramework
         /// <summary> Switches to the default Color (i.e. the same color as the device has right after a successful connection has
         ///   been established). </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 SwitchToDefaultColor()
         {
@@ -208,7 +208,7 @@ namespace wclWeDoFramework
         /// <summary> Sets the RGB color. </summary>
         /// <param name="Rgb"> The RGB color. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seealso cref="System.Windows.Media.Color"/>
         public Int32 SetColor(Color Rgb)
@@ -226,7 +226,7 @@ namespace wclWeDoFramework
         /// <summary> Sets the index of the currently selected color (discrete mode). </summary>
         /// <param name="Index"> The color index. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 SetColorIndex(wclWeDoColor Index)
         {
@@ -243,7 +243,7 @@ namespace wclWeDoFramework
         /// <summary> Sets the mode of the RGB light. </summary>
         /// <param name="Mode"> The RGB lite mode. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seealso cref="wclWeDoRgbLightMode"/>
         public Int32 SetMode(wclWeDoRgbLightMode Mode)

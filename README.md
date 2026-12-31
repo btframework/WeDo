@@ -19,14 +19,14 @@ For any other usage of the We Do Framework refer to the [Wireless Communication 
 
 ### Common Requirements
 
-- [Bluetooth Framework](https://www.btframework.com/bluetoothframework.htm) 7.18.2.0 or later
+- [Bluetooth Framework](https://www.btframework.com/bluetoothframework.htm) 7.19.37.0 or later
 - Windows 7 and above (see remarks below)
 - Bluetooth 4.0 (or high) hardware
 
 ### .NET Edition Requirements
 
 - .NET Framework 4.0 or high
-- Visual Studio 2019 or high
+- Visual Studio 2022 or high
 - [Bluetooth Framework .NET Edition](https://www.btframework.com/bluetoothframework.htm#download) (demo version is included)
 
 ### VCL Edition Requirements

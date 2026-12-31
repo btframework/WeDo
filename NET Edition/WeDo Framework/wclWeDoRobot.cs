@@ -199,7 +199,7 @@ namespace wclWeDoFramework
 
         /// <summary> Starts connection to the WeDo Hubs. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <remarks> The method starts searching for WeDo Hubs and to connect to each found. Once the Hub found
         ///   the <c>OnHubFound</c> event fires. An application may accept connection to this Hub by setting
@@ -232,7 +232,7 @@ namespace wclWeDoFramework
 
         /// <summary> Stops the WeDo Robot. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Stop()
         {

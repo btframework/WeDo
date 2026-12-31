@@ -44,7 +44,7 @@ namespace wclWeDoFramework
 
         /// <summary> Resets the sensor. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Reset()
         {

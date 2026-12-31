@@ -232,7 +232,7 @@ namespace wclWeDoFramework
 
         /// <summary> Fires the <c>OnConnected</c> event. </summary>
         /// <param name="Error"> If the connection has been established the parameter is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If connection has not been established the
+        ///   <c>WCL_E_SUCCESS</c>. If connection has not been established the
         ///   parameter value is one of the Bluetooth error codes. </param>
         protected virtual void DoConnected(Int32 Error)
         {
@@ -340,13 +340,12 @@ namespace wclWeDoFramework
         }
 
         /// <summary> Connects to a selected WeDo Hub. </summary>
-        /// <param name="Radio"> The <see cref="wclBluetoothRadio" /> object that should be used
+        /// <param name="Radio"> The <c>wclBluetoothRadio</c> object that should be used
         ///   for executing Bluetooth LE connection. </param>
         /// <param name="Address"> The WeDo Hub MAC address. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
-        /// <seealso cref="wclBluetoothRadio" />
         public Int32 Connect(wclBluetoothRadio Radio, Int64 Address)
         {
             if (Radio == null || Address == 0)
@@ -363,7 +362,7 @@ namespace wclWeDoFramework
 
         /// <summary> Disconnects from WeDo Hub. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Disconnect()
         {
@@ -374,7 +373,7 @@ namespace wclWeDoFramework
 
         /// <summary> Turns the Hub off. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <remarks> The method sends the Turn Off command to the connected Hub. </remarks>
         public Int32 TurnOff()
@@ -386,7 +385,7 @@ namespace wclWeDoFramework
         /// <param name="Name"> If the method completed with success the parameter contains the
         ///   current device name. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>wclErrors.WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 ReadDeviceName(out String Name)
         {
@@ -396,7 +395,7 @@ namespace wclWeDoFramework
         /// <summary> Writes new device name. </summary>
         /// <param name="Name"> The new device name. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 WriteDeviceName(String Name)
         {
@@ -406,7 +405,7 @@ namespace wclWeDoFramework
         /// <summary> Reads the button state. </summary>
         /// <param name="Pressed"> <c>True</c> if button is pressed. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 ReadButtonState(out Boolean Pressed)
         {
@@ -434,7 +433,6 @@ namespace wclWeDoFramework
         public Boolean Connected { get { return FConnected; } }
         /// <summary> Gets internal GATT client state. </summary>
         /// <value> The internal GATT client state. </value>
-        /// <seealso cref="wclClientState" />
         public wclClientState ClientState { get { return FClient.State; } }
         /// <summary> Gets the list of the attached IO devices. </summary>
         /// <value> The list of the attached IO devices. </value>
@@ -443,10 +441,8 @@ namespace wclWeDoFramework
 
         /// <summary> The event fires when connection to a WeDo Hub
         ///   has been established. </summary>
-        /// <seealso cref="wclClientConnectionConnectEvent" />
         public event wclClientConnectionConnectEvent OnConnected;
         /// <summary> The event fires when WeDo Hub has been disconnected. </summary>
-        /// <seealso cref="wclClientConnectionDisconnectEvent" />
         public event wclClientConnectionDisconnectEvent OnDisconnected;
         /// <summary> The event fires when button state has been changed. </summary>
         /// <seealso cref="wclWeDoHubButtonStateChangedEvent"/>

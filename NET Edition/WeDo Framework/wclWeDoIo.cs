@@ -253,7 +253,7 @@ namespace wclWeDoFramework
         /// <summary> Sends data to the IO service. </summary>
 		/// <param name="Data"> The data to write. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
 		protected Int32 WriteData(Byte[] Data)
         {
@@ -263,7 +263,7 @@ namespace wclWeDoFramework
         /// <summary> If the notifications is disabled for the service in the Input Format you will have to use
         ///   this method to request an updated value for the service. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
 		protected Int32 SendReadValueRequest()
         {
@@ -272,7 +272,7 @@ namespace wclWeDoFramework
 
         /// <summary> Sends a reset command to the Device. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
 		protected Int32 ResetSensor()
         {
@@ -298,7 +298,7 @@ namespace wclWeDoFramework
         /// <summary> Send an updated input format for this service to the device. </summary>
 		/// <param name="Format"> New input format. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seelso cref="wclWeDoInputFormat"/>
 		protected Int32 SendInputFormat(wclWeDoInputFormat Format)
@@ -309,7 +309,7 @@ namespace wclWeDoFramework
         /// <summary> Changes mode of the Input Format. </summary>
         /// <param name="Mode"> The Input Format mode. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         protected Int32 SetInputFormatMode(Byte Mode)
         {
@@ -367,7 +367,7 @@ namespace wclWeDoFramework
 
         /// <summary> Creates new IO device object. </summary>
         /// <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-        ///   the <seealso cref="wclEInvalidArgument"/> exception raises. </param>
+        ///   the <c>wclEInvalidArgument</c> exception raises. </param>
         /// <param name="ConnectionId"> The device's Connection ID. </param>
         /// <seealso cref="wclWeDoHub"/>
         /// <exception cref="wclEInvalidArgument"> The exception raises when the <c>Hub</c>

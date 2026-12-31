@@ -77,7 +77,7 @@ namespace wclWeDoFramework
 		/// <param name="Frequency"> The frequency to play (max allowed frequency is 1500). </param>
 		/// <param name="Duration"> The duration to play (max supported is 65535 milli seconds). </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 PlayTone(UInt16 Frequency, UInt16 Duration)
         {
@@ -94,7 +94,7 @@ namespace wclWeDoFramework
         /// <param name="Octave"> The octave in which to play the node. </param>
         /// <param name="Duration"> The duration to play (max supported is 65535 milli seconds). </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <seealso cref="wclWeDoPiezoNote"/>
         public Int32 PlayNote(wclWeDoPiezoNote Note, Byte Octave, UInt16 Duration)
@@ -124,7 +124,7 @@ namespace wclWeDoFramework
 
         /// <summary> Stop playing any currently playing tone. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 StopPlaying()
         {

@@ -98,7 +98,7 @@ namespace wclWeDoFramework
 
         /// <summary> Creates new color sensor device object. </summary>
         /// <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-        ///   the <seealso cref="wclEInvalidArgument"/> exception raises. </param>
+        ///   the <c>wclEInvalidArgument</c> exception raises. </param>
         /// <param name="ConnectionId"> The device's Connection ID. </param>
         /// <seealso cref="wclWeDoHub"/>
         /// <exception cref="wclEInvalidArgument"> The exception raises when the <c>Hub</c>

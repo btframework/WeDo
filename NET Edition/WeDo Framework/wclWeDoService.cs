@@ -52,11 +52,9 @@ namespace wclWeDoFramework
             return wclErrors.WCL_E_SUCCESS;
         }
 
-        /// <summary> Converts <see cref="wclGattUuid"/> type to standard system <see cref="Guid"/>. </summary>
-        /// <param name="Uuid"> The <see cref="wclGattUuid"/> that should be converted. </param>
-        /// <returns> The <see cref="Guid"/> composed from the <c>Uuid</c>. </returns>
-        /// <seealso cref="Guid"/>
-        /// <seealso cref="wclGattUuid"/>
+        /// <summary> Converts <c>wclGattUuid</c> type to standard system <c>Guid</c>. </summary>
+        /// <param name="Uuid"> The <c>wclGattUuid</c> that should be converted. </param>
+        /// <returns> The <c>Guid</c> composed from the <c>Uuid</c>. </returns>
         protected Guid ToGuid(wclGattUuid Uuid)
         {
             if (!Uuid.IsShortUuid)
@@ -70,14 +68,12 @@ namespace wclWeDoFramework
             return new Guid(Uuid.ShortUuid, Data2, Data3, Data4);
         }
 
-        /// <summary> Compares the attribute's <see cref="wclGattUuid"/> with given standard
-        ///   system <see cref="Guid"/>. </summary>
-        /// <param name="GattUuid"> The attribute's <see cref="wclGattUuid"/>. </param>
-        /// <param name="Uuid">The system <see cref="Guid"/>. </param>
+        /// <summary> Compares the attribute's <c>wclGattUuid</c> with given standard
+        ///   system <c>Guid</c>. </summary>
+        /// <param name="GattUuid"> The attribute's <c>wclGattUuid</c>. </param>
+        /// <param name="Uuid">The system <c>Guid</c>. </param>
         /// <returns> Returns <c>true</c> if the attribute's UUID is equals to the GUID.
         ///   Returns <c>false</c> otherwise. </returns>
-        /// <seealso cref="Guid"/>
-        /// <seealso cref="wclGattUuid"/>
         protected Boolean CompareGuid(wclGattUuid GattUuid, Guid Uuid)
         {
             return (ToGuid(GattUuid) == Uuid);
@@ -88,10 +84,8 @@ namespace wclWeDoFramework
         /// <param name="Service"> If the method completed with success the parameter
         ///   contains found service. Otherwise the parameter is <c>null</c>. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
-        /// <seealso cref="Guid"/>
-        /// <seealso cref="wclGattService"/>
         protected Int32 FindService(Guid Uuid, out wclGattService? Service)
         {
             Service = null;
@@ -118,11 +112,8 @@ namespace wclWeDoFramework
         /// <param name="Characteristic"> If the method completed with success the
         ///   parameter contains the found characteristic. Otherwise the parameter is <c>null</c>. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
-        /// <seealso cref="Guid"/>
-        /// <seealso cref="wclGattService"/>
-        /// <seealso cref="wclGattCharacteristic"/>
         protected Int32 FindCharacteristic(Guid Uuid, wclGattService? Service,
             out wclGattCharacteristic? Characteristic)
         {
@@ -150,9 +141,8 @@ namespace wclWeDoFramework
         /// <summary> Subscribes to the changes notifications of the given characteristic. </summary>
         /// <param name="Characteristic"> The characteristic. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
-        /// <seealso cref="wclGattCharacteristic"/>
         protected Int32 SubscribeForNotifications(wclGattCharacteristic? Characteristic)
         {
             if (Characteristic == null)
@@ -174,7 +164,6 @@ namespace wclWeDoFramework
 
         /// <summary> Unsubscribes from the changes notifications of the given characteristic. </summary>
         /// <param name="Characteristic"> The characteristic to unsubsribe. </param>
-        /// <seealso cref="wclGattCharacteristic"/>
         protected void UnsubscribeFromNotifications(wclGattCharacteristic? Characteristic)
         {
             if (FClient.State == wclClientState.csConnected && Characteristic != null)
@@ -191,7 +180,7 @@ namespace wclWeDoFramework
         /// <param name="Characteristic"> The GATT characteristic. </param>
         /// <param name="Value"> If the method completed with success contains the read value. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         protected Int32 ReadStringValue(wclGattCharacteristic? Characteristic, out String Value)
         {
@@ -217,7 +206,7 @@ namespace wclWeDoFramework
         /// <param name="Characteristic"> The GATT characteristic. </param>
         /// <param name="Value"> If the method completed with success contains the read value. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         protected Int32 ReadByteValue(wclGattCharacteristic? Characteristic, out Byte Value)
         {
@@ -241,7 +230,7 @@ namespace wclWeDoFramework
 
         /// <summary> Initializes the WeDo service. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         /// <remarks> A derived clases must override this method to initialize all required
         ///   parameters to work with WeDo service. </remarks>
@@ -253,7 +242,6 @@ namespace wclWeDoFramework
 
         /// <summary> Gets the GATT client object. </summary>
         /// <value> The GATT client object. </value>
-        /// <seealso cref="wclGattClient"/>
         protected internal wclGattClient Client { get { return FClient; } }
 
         /// <summary> This method called internally by the <see cref="wclWeDoHub"/>
@@ -297,7 +285,7 @@ namespace wclWeDoFramework
         internal Boolean Connected { get { return FConnected; } }
 
         /// <summary> Creates new WeDo Service Client object. </summary>
-        /// <param name="Client"> The <see cref="wclGattClient"/> object that handles the connection
+        /// <param name="Client"> The <c>wclGattClient</c> object that handles the connection
         ///   to a WeDo device. </param>
         /// <param name="Hub"> The <see cref="wclWeDoHub"/> object that owns the service. </param>
         /// <exception cref="wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>

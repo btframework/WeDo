@@ -174,7 +174,7 @@ namespace wclWeDoFramework
 
         /// <summary> Initializes the WeDo service. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         protected override Int32 Initialize()
         {
@@ -369,7 +369,7 @@ namespace wclWeDoFramework
         }
 
         /// <summary> Creates new IO service client. </summary>
-        /// <param name="Client"> The <see cref="wclGattClient"/> object that handles the connection
+        /// <param name="Client"> The <c>wclGattClient</c> object that handles the connection
         ///   to a WeDo device. </param>
         /// <param name="Hub"> The <see cref="wclWeDoHub"/> object that owns the service. </param>
         /// <exception cref="wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>

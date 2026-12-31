@@ -12,16 +12,6 @@
     <FileAlignment>512</FileAlignment>
     <Deterministic>true</Deterministic>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>bin\Debug\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
     <DebugType>pdbonly</DebugType>
@@ -48,7 +38,7 @@
       <HintPath>..\..\WCL\wclCommunication.dll</HintPath>
     </Reference>
     <Reference Include="wclWeDoFramework">
-      <HintPath>..\..\WCL\wclWeDoFramework.dll</HintPath>
+      <HintPath>..\..\Lib\net40\wclWeDoFramework.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>

@@ -20,7 +20,7 @@
         <member name="M:wclWeDoFramework.wclWeDoBatteryLevelService.Initialize">
             <summary> Initializes the WeDo service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoBatteryLevelService.Uninitialize">
@@ -35,7 +35,7 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoBatteryLevelService.#ctor(wclBluetooth.wclGattClient,wclWeDoFramework.wclWeDoHub)">
             <summary> Creates new Battery Level service client. </summary>
-            <param name="Client"> The <see cref="T:wclBluetooth.wclGattClient"/> object that handles the connection
+            <param name="Client"> The <c>wclGattClient</c> object that handles the connection
               to a WeDo device. </param>
             <param name="Hub"> The <see cref="T:wclWeDoFramework.wclWeDoHub"/> object that owns the service. </param>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>
@@ -45,7 +45,7 @@
             <summary> Reads the device's battery level. </summary>
             <param name="Level"> the current battery level in percents. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="E:wclWeDoFramework.wclWeDoBatteryLevelService.OnBatteryLevelChanged">
@@ -97,7 +97,7 @@
         <member name="M:wclWeDoFramework.wclWeDoColorSensor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new color sensor device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -120,7 +120,7 @@
         <member name="M:wclWeDoFramework.wclWeDoCurrentSensor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new current sensor device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -194,7 +194,7 @@
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.Initialize">
             <summary> Initializes the WeDo service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.Uninitialize">
@@ -202,7 +202,7 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.#ctor(wclBluetooth.wclGattClient,wclWeDoFramework.wclWeDoHub)">
             <summary> Creates new Device Information service client. </summary>
-            <param name="Client"> The <see cref="T:wclBluetooth.wclGattClient"/> object that handles the connection
+            <param name="Client"> The <c>wclGattClient</c> object that handles the connection
               to a WeDo device. </param>
             <param name="Hub"> The <see cref="T:wclWeDoFramework.wclWeDoHub"/> object that owns the service. </param>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>
@@ -213,7 +213,7 @@
             <param name="Version"> If the method completed with success the parameter contains the
               current device's firmware version. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.ReadHardwareVersion(System.String@)">
@@ -221,7 +221,7 @@
             <param name="Version"> If the method completed with success the parameter contains the
               current device's hardware version. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.ReadSoftwareVersion(System.String@)">
@@ -229,7 +229,7 @@
             <param name="Version"> If the method completed with success the parameter contains the
               current device's software version. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoDeviceInformationService.ReadManufacturerName(System.String@)">
@@ -237,7 +237,7 @@
             <param name="Name"> If the method completed with success the parameter contains the
               current device's manufacturer name. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="T:wclWeDoFramework.wclWeDoBatteryType">
@@ -261,7 +261,7 @@
         <member name="M:wclWeDoFramework.wclWeDoHub.DoConnected(System.Int32)">
             <summary> Fires the <c>OnConnected</c> event. </summary>
             <param name="Error"> If the connection has been established the parameter is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If connection has not been established the
+              <c>WCL_E_SUCCESS</c>. If connection has not been established the
               parameter value is one of the Bluetooth error codes. </param>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.DoDisconnected(System.Int32)">
@@ -300,24 +300,23 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.Connect(wclBluetooth.wclBluetoothRadio,System.Int64)">
             <summary> Connects to a selected WeDo Hub. </summary>
-            <param name="Radio"> The <see cref="T:wclBluetooth.wclBluetoothRadio" /> object that should be used
+            <param name="Radio"> The <c>wclBluetoothRadio</c> object that should be used
               for executing Bluetooth LE connection. </param>
             <param name="Address"> The WeDo Hub MAC address. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
-            <seealso cref="T:wclBluetooth.wclBluetoothRadio" />
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.Disconnect">
             <summary> Disconnects from WeDo Hub. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.TurnOff">
             <summary> Turns the Hub off. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <remarks> The method sends the Turn Off command to the connected Hub. </remarks>
         </member>
@@ -326,21 +325,21 @@
             <param name="Name"> If the method completed with success the parameter contains the
               current device name. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>wclErrors.WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.WriteDeviceName(System.String)">
             <summary> Writes new device name. </summary>
             <param name="Name"> The new device name. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHub.ReadButtonState(System.Boolean@)">
             <summary> Reads the button state. </summary>
             <param name="Pressed"> <c>True</c> if button is pressed. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="P:wclWeDoFramework.wclWeDoHub.DeviceInformation">
@@ -369,7 +368,6 @@
         <member name="P:wclWeDoFramework.wclWeDoHub.ClientState">
             <summary> Gets internal GATT client state. </summary>
             <value> The internal GATT client state. </value>
-            <seealso cref="T:wclCommunication.wclClientState" />
         </member>
         <member name="P:wclWeDoFramework.wclWeDoHub.IoDevices">
             <summary> Gets the list of the attached IO devices. </summary>
@@ -379,11 +377,9 @@
         <member name="E:wclWeDoFramework.wclWeDoHub.OnConnected">
             <summary> The event fires when connection to a WeDo Hub
               has been established. </summary>
-            <seealso cref="T:wclCommunication.wclClientConnectionConnectEvent" />
         </member>
         <member name="E:wclWeDoFramework.wclWeDoHub.OnDisconnected">
             <summary> The event fires when WeDo Hub has been disconnected. </summary>
-            <seealso cref="T:wclCommunication.wclClientConnectionDisconnectEvent" />
         </member>
         <member name="E:wclWeDoFramework.wclWeDoHub.OnButtonStateChanged">
             <summary> The event fires when button state has been changed. </summary>
@@ -433,7 +429,7 @@
         <member name="M:wclWeDoFramework.wclWeDoHubService.Initialize">
             <summary> Initializes the WeDo service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHubService.Uninitialize">
@@ -474,7 +470,7 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoHubService.#ctor(wclBluetooth.wclGattClient,wclWeDoFramework.wclWeDoHub)">
             <summary> Creates new IO service client. </summary>
-            <param name="Client"> The <see cref="T:wclBluetooth.wclGattClient"/> object that handles the connection
+            <param name="Client"> The <c>wclGattClient</c> object that handles the connection
               to a WeDo device. </param>
             <param name="Hub"> The <see cref="T:wclWeDoFramework.wclWeDoHub"/> object that owns the service. </param>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>
@@ -566,20 +562,20 @@
             <summary> Sends data to the IO service. </summary>
             <param name="Data"> The data to write. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIo.SendReadValueRequest">
             <summary> If the notifications is disabled for the service in the Input Format you will have to use
               this method to request an updated value for the service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIo.ResetSensor">
             <summary> Sends a reset command to the Device. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIo.AddValidDataFormat(wclWeDoFramework.wclWeDoDataFormat)">
@@ -596,7 +592,7 @@
             <summary> Send an updated input format for this service to the device. </summary>
             <param name="Format"> New input format. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seelso cref="T:wclWeDoFramework.wclWeDoInputFormat"/>
         </member>
@@ -604,7 +600,7 @@
             <summary> Changes mode of the Input Format. </summary>
             <param name="Mode"> The Input Format mode. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIo.InputFormatChanged(wclWeDoFramework.wclWeDoInputFormat)">
@@ -656,7 +652,7 @@
         <member name="M:wclWeDoFramework.wclWeDoIo.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new IO device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -736,7 +732,7 @@
         <member name="M:wclWeDoFramework.wclWeDoIoService.Initialize">
             <summary> Initializes the WeDo service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIoService.Uninitialize">
@@ -751,7 +747,7 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoIoService.#ctor(wclBluetooth.wclGattClient,wclWeDoFramework.wclWeDoHub)">
             <summary> Creates new IO service client. </summary>
-            <param name="Client"> The <see cref="T:wclBluetooth.wclGattClient"/> object that handles the connection
+            <param name="Client"> The <c>wclGattClient</c> object that handles the connection
               to a WeDo device. </param>
             <param name="Hub"> The <see cref="T:wclWeDoFramework.wclWeDoHub"/> object that owns the service. </param>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>
@@ -794,7 +790,7 @@
         <member name="M:wclWeDoFramework.wclWeDoMotionSensor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new motion sensor device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -804,7 +800,7 @@
             <summary> Sets the motion sensor mode. </summary>
             <param name="Mode"> The motion sensor mode. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:wclWeDoFramework.wclWeDoMotionSensorMode"/>
         </member>
@@ -857,7 +853,7 @@
         <member name="M:wclWeDoFramework.wclWeDoMotor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new motor class object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -866,13 +862,13 @@
         <member name="M:wclWeDoFramework.wclWeDoMotor.Brake">
             <summary> Sends a command to stop (brake) the motor. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoMotor.Drift">
             <summary> Sends a command to stop (drift/float) the motor. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoMotor.Run(wclWeDoFramework.wclWeDoMotorDirection,System.Byte)">
@@ -881,7 +877,7 @@
             <param name="Direction"> The direction to run the motor. </param>
             <param name="Power"> The power to run the motor with. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:wclWeDoFramework.wclWeDoMotorDirection"/>
         </member>
@@ -960,7 +956,7 @@
             <param name="Frequency"> The frequency to play (max allowed frequency is 1500). </param>
             <param name="Duration"> The duration to play (max supported is 65535 milli seconds). </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoPiezo.PlayNote(wclWeDoFramework.wclWeDoPiezoNote,System.Byte,System.UInt16)">
@@ -969,14 +965,14 @@
             <param name="Octave"> The octave in which to play the node. </param>
             <param name="Duration"> The duration to play (max supported is 65535 milli seconds). </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:wclWeDoFramework.wclWeDoPiezoNote"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoPiezo.StopPlaying">
             <summary> Stop playing any currently playing tone. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="T:wclWeDoFramework.wclWeDoResetableSensor">
@@ -995,7 +991,7 @@
         <member name="M:wclWeDoFramework.wclWeDoResetableSensor.Reset">
             <summary> Resets the sensor. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="T:wclWeDoFramework.wclWeDoRgbLightMode">
@@ -1080,21 +1076,21 @@
         <member name="M:wclWeDoFramework.wclWeDoRgbLight.SwitchOff">
             <summary> Switch off the RGB light on the device. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoRgbLight.SwitchToDefaultColor">
             <summary> Switches to the default Color (i.e. the same color as the device has right after a successful connection has
               been established). </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoRgbLight.SetColor(System.Windows.Media.Color)">
             <summary> Sets the RGB color. </summary>
             <param name="Rgb"> The RGB color. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:System.Windows.Media.Color"/>
         </member>
@@ -1102,14 +1098,14 @@
             <summary> Sets the index of the currently selected color (discrete mode). </summary>
             <param name="Index"> The color index. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoRgbLight.SetMode(wclWeDoFramework.wclWeDoRgbLightMode)">
             <summary> Sets the mode of the RGB light. </summary>
             <param name="Mode"> The RGB lite mode. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:wclWeDoFramework.wclWeDoRgbLightMode"/>
         </member>
@@ -1207,7 +1203,7 @@
         <member name="M:wclWeDoFramework.wclWeDoRobot.Start">
             <summary> Starts connection to the WeDo Hubs. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <remarks> The method starts searching for WeDo Hubs and to connect to each found. Once the Hub found
               the <c>OnHubFound</c> event fires. An application may accept connection to this Hub by setting
@@ -1216,7 +1212,7 @@
         <member name="M:wclWeDoFramework.wclWeDoRobot.Stop">
             <summary> Stops the WeDo Robot. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoRobot.GetVoltageSensor(wclWeDoFramework.wclWeDoHub)">
@@ -1336,21 +1332,17 @@
             <summary> The base class for all WeDo services. </summary>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.ToGuid(wclBluetooth.wclGattUuid)">
-            <summary> Converts <see cref="T:wclBluetooth.wclGattUuid"/> type to standard system <see cref="T:System.Guid"/>. </summary>
-            <param name="Uuid"> The <see cref="T:wclBluetooth.wclGattUuid"/> that should be converted. </param>
-            <returns> The <see cref="T:System.Guid"/> composed from the <c>Uuid</c>. </returns>
-            <seealso cref="T:System.Guid"/>
-            <seealso cref="T:wclBluetooth.wclGattUuid"/>
+            <summary> Converts <c>wclGattUuid</c> type to standard system <c>Guid</c>. </summary>
+            <param name="Uuid"> The <c>wclGattUuid</c> that should be converted. </param>
+            <returns> The <c>Guid</c> composed from the <c>Uuid</c>. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.CompareGuid(wclBluetooth.wclGattUuid,System.Guid)">
-            <summary> Compares the attribute's <see cref="T:wclBluetooth.wclGattUuid"/> with given standard
-              system <see cref="T:System.Guid"/>. </summary>
-            <param name="GattUuid"> The attribute's <see cref="T:wclBluetooth.wclGattUuid"/>. </param>
-            <param name="Uuid">The system <see cref="T:System.Guid"/>. </param>
+            <summary> Compares the attribute's <c>wclGattUuid</c> with given standard
+              system <c>Guid</c>. </summary>
+            <param name="GattUuid"> The attribute's <c>wclGattUuid</c>. </param>
+            <param name="Uuid">The system <c>Guid</c>. </param>
             <returns> Returns <c>true</c> if the attribute's UUID is equals to the GUID.
               Returns <c>false</c> otherwise. </returns>
-            <seealso cref="T:System.Guid"/>
-            <seealso cref="T:wclBluetooth.wclGattUuid"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.FindService(System.Guid,System.Nullable{wclBluetooth.wclGattService}@)">
             <summary> Finds the service with given UUID. </summary>
@@ -1358,10 +1350,8 @@
             <param name="Service"> If the method completed with success the parameter
               contains found service. Otherwise the parameter is <c>null</c>. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
-            <seealso cref="T:System.Guid"/>
-            <seealso cref="T:wclBluetooth.wclGattService"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.FindCharacteristic(System.Guid,System.Nullable{wclBluetooth.wclGattService},System.Nullable{wclBluetooth.wclGattCharacteristic}@)">
             <summary> Finds the characteristic with given UUID. </summary>
@@ -1371,31 +1361,26 @@
             <param name="Characteristic"> If the method completed with success the
               parameter contains the found characteristic. Otherwise the parameter is <c>null</c>. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
-            <seealso cref="T:System.Guid"/>
-            <seealso cref="T:wclBluetooth.wclGattService"/>
-            <seealso cref="T:wclBluetooth.wclGattCharacteristic"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.SubscribeForNotifications(System.Nullable{wclBluetooth.wclGattCharacteristic})">
             <summary> Subscribes to the changes notifications of the given characteristic. </summary>
             <param name="Characteristic"> The characteristic. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
-            <seealso cref="T:wclBluetooth.wclGattCharacteristic"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.UnsubscribeFromNotifications(System.Nullable{wclBluetooth.wclGattCharacteristic})">
             <summary> Unsubscribes from the changes notifications of the given characteristic. </summary>
             <param name="Characteristic"> The characteristic to unsubsribe. </param>
-            <seealso cref="T:wclBluetooth.wclGattCharacteristic"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.ReadStringValue(System.Nullable{wclBluetooth.wclGattCharacteristic},System.String@)">
             <summary> Reads string value from the given characteristic. </summary>
             <param name="Characteristic"> The GATT characteristic. </param>
             <param name="Value"> If the method completed with success contains the read value. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.ReadByteValue(System.Nullable{wclBluetooth.wclGattCharacteristic},System.Byte@)">
@@ -1403,13 +1388,13 @@
             <param name="Characteristic"> The GATT characteristic. </param>
             <param name="Value"> If the method completed with success contains the read value. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.Initialize">
             <summary> Initializes the WeDo service. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <remarks> A derived clases must override this method to initialize all required
               parameters to work with WeDo service. </remarks>
@@ -1421,7 +1406,6 @@
         <member name="P:wclWeDoFramework.wclWeDoService.Client">
             <summary> Gets the GATT client object. </summary>
             <value> The GATT client object. </value>
-            <seealso cref="T:wclBluetooth.wclGattClient"/>
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.CharacteristicChanged(System.UInt16,System.Byte[])">
             <summary> This method called internally by the <see cref="T:wclWeDoFramework.wclWeDoHub"/>
@@ -1432,7 +1416,7 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoService.#ctor(wclBluetooth.wclGattClient,wclWeDoFramework.wclWeDoHub)">
             <summary> Creates new WeDo Service Client object. </summary>
-            <param name="Client"> The <see cref="T:wclBluetooth.wclGattClient"/> object that handles the connection
+            <param name="Client"> The <c>wclGattClient</c> object that handles the connection
               to a WeDo device. </param>
             <param name="Hub"> The <see cref="T:wclWeDoFramework.wclWeDoHub"/> object that owns the service. </param>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises if the <c>Client</c> or <c>Hub</c>
@@ -1526,7 +1510,7 @@
         <member name="M:wclWeDoFramework.wclWeDoTiltSensor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new tilt sensor device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -1536,7 +1520,7 @@
             <summary> Sets the tilt sensor mode. </summary>
             <param name="Mode"> The tils sensor mode. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
             <seealso cref="T:wclWeDoFramework.wclWeDoTiltSensorMode"/>
         </member>
@@ -1634,7 +1618,7 @@
         <member name="M:wclWeDoFramework.wclWeDoVoltageSensor.#ctor(wclWeDoFramework.wclWeDoHub,System.Byte)">
             <summary> Creates new voltage sensor device object. </summary>
             <param name="Hub"> The Hub object that owns the device. If this parameter is <c>null</c>
-              the <seealso cref="T:wclCommon.wclEInvalidArgument"/> exception raises. </param>
+              the <c>wclEInvalidArgument</c> exception raises. </param>
             <param name="ConnectionId"> The device's Connection ID. </param>
             <seealso cref="T:wclWeDoFramework.wclWeDoHub"/>
             <exception cref="T:wclCommon.wclEInvalidArgument"> The exception raises when the <c>Hub</c>
@@ -1692,17 +1676,16 @@
         </member>
         <member name="M:wclWeDoFramework.wclWeDoWatcher.Start(wclBluetooth.wclBluetoothRadio)">
             <summary> Starts watching (discovering) for WeDo devices. </summary>
-            <param name="Radio"> The <see cref="T:wclBluetooth.wclBluetoothRadio" /> object that should be used
+            <param name="Radio"> The <c>wclBluetoothRadio</c> object that should be used
               for executing Bluetooth LE discovering. </param>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
-            <seealso cref="T:wclBluetooth.wclBluetoothRadio" />
         </member>
         <member name="M:wclWeDoFramework.wclWeDoWatcher.Stop">
             <summary> Stops discovering WeDo devices. </summary>
             <returns> If the method completed with success the returning value is
-              <see cref="F:wclCommon.wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+              <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
               one of the Bluetooth Framework error code. </returns>
         </member>
         <member name="P:wclWeDoFramework.wclWeDoWatcher.Active">
@@ -1711,10 +1694,9 @@
               Returns <c>false</c> otherwise. </value>
         </member>
         <member name="P:wclWeDoFramework.wclWeDoWatcher.Radio">
-            <summary> Gets the <see cref="T:wclBluetooth.wclBluetoothRadio"/> object that is used for searching WeDo hubs. </summary>
-            <value> If Watcher is searching returns the <see cref="T:wclBluetooth.wclBluetoothRadio"/> object used for
+            <summary> Gets the <c>wclBluetoothRadio</c> object that is used for searching WeDo hubs. </summary>
+            <value> If Watcher is searching returns the <c>wclBluetoothRadio</c> object used for
               searching. If the Watcher is not active returns <c>nil</c>. </value>
-            <seealso cref="T:wclBluetooth.wclBluetoothRadio"/>
         </member>
         <member name="E:wclWeDoFramework.wclWeDoWatcher.OnHubFound">
             <summary> The event fires when new WeDo Hub has been found. </summary>

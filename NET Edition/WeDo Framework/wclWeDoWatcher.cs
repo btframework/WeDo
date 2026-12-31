@@ -251,12 +251,11 @@ namespace wclWeDoFramework
         }
 
         /// <summary> Starts watching (discovering) for WeDo devices. </summary>
-        /// <param name="Radio"> The <see cref="wclBluetoothRadio" /> object that should be used
+        /// <param name="Radio"> The <c>wclBluetoothRadio</c> object that should be used
         ///   for executing Bluetooth LE discovering. </param>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
-        /// <seealso cref="wclBluetoothRadio" />
         public Int32 Start(wclBluetoothRadio Radio)
         {
             // First, try to open message receiver.
@@ -274,7 +273,7 @@ namespace wclWeDoFramework
 
         /// <summary> Stops discovering WeDo devices. </summary>
         /// <returns> If the method completed with success the returning value is
-        ///   <see cref="wclErrors.WCL_E_SUCCESS" />. If the method failed the returning value is
+        ///   <c>WCL_E_SUCCESS</c>. If the method failed the returning value is
         ///   one of the Bluetooth Framework error code. </returns>
         public Int32 Stop()
         {
@@ -289,10 +288,9 @@ namespace wclWeDoFramework
         ///   Returns <c>false</c> otherwise. </value>
         public Boolean Active { get { return FWatcher.Monitoring; } }
 
-        /// <summary> Gets the <see cref="wclBluetoothRadio"/> object that is used for searching WeDo hubs. </summary>
-        /// <value> If Watcher is searching returns the <see cref="wclBluetoothRadio"/> object used for
+        /// <summary> Gets the <c>wclBluetoothRadio</c> object that is used for searching WeDo hubs. </summary>
+        /// <value> If Watcher is searching returns the <c>wclBluetoothRadio</c> object used for
         ///   searching. If the Watcher is not active returns <c>nil</c>. </value>
-        /// <seealso cref="wclBluetoothRadio"/>
         public wclBluetoothRadio Radio
         {
             get
@@ -321,3 +319,4 @@ namespace wclWeDoFramework
         public event EventHandler OnStopped;
     };
 }
+1
